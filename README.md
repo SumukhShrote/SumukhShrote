@@ -1,26 +1,186 @@
-<h1 align="center">Hi 👋, I'm Sumukh</h1>
-<h3 align="center">Passionate AI & Robotics Engineer implementing learning-based robotics concepts in real-world applications.</h3>
+<h1 align="center">Hi, I'm Sumukh Shrote</h1>
 
-- 🔭 I’m currently working on **Learning based Robotics**
-
-- 👯 I’m looking to collaborate on **DL/RL And Robotics Projects**
-
-- 📫 How to reach me **sumukhshrote@gmail.com**
-
-As a computer science student, I possess a keen interest in the ﬁelds of robotics, deep learning, and reinforcement learning. I am actively seeking opportunities to apply the principles of these domains in practical, real-world scenarios and integrate them with robotics technology.
-
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/sumukh-shrote" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sumukh-shrote" height="30" width="40" /></a>
-<a href="https://kaggle.com/sumukhshrote" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="sumukhshrote" height="30" width="40" /></a>
-<a href="https://instagram.com/sumukh_shrote" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="sumukh_shrote" height="30" width="40" /></a>
+<p align="center">
+  <b>Robot Learning · World Models · Reinforcement Learning · Robotic Control</b>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+<p align="center">
+  M.S.E. in Robotics | University of Pennsylvania
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sumukhshrote&show_icons=true&locale=en&layout=compact" alt="sumukhshrote" /></p>
+<p align="center">
+  <a href="https://sumukhshrote.github.io/">Website</a> •
+  <a href="https://linkedin.com/in/sumukh-shrote">LinkedIn</a> •
+  <a href="mailto:sshrote1@engineering.upenn.edu">Email</a>
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sumukhshrote&show_icons=true&locale=en" alt="sumukhshrote" /></p>
+---
 
+## About Me
+
+I am a second-year master's student in Robotics at the University
+of Pennsylvania. My research focuses on sensor-based reinforcement
+learning for high-performance robotic control, with particular
+interests in world models, structured representation learning,
+and sim-to-real transfer.
+
+I currently work with Professor Vijay Kumar at Kumar Robotics,
+investigating learning-based aerial control, visual representations,
+and action-conditioned predictive models for physical systems.
+
+I have also worked with Professors Eric Eaton and C. J. Taylor
+at the GRASP Laboratory on autonomous perception, semantic
+exploration, and navigation for the DARPA Triage Challenge.
+
+My broader goal is to develop robotic learning systems that
+acquire effective control behaviors through interaction, leverage
+existing knowledge, and adapt across tasks and physical conditions.
+
+## Research Interests
+
+- World Models and Model-Based Reinforcement Learning
+- Sensor-Based Reinforcement Learning
+- Structured Physical Representation Learning
+- High-Performance Robotic Control
+- Sim-to-Real Transfer and Dynamics Adaptation
+- Cross-Embodiment Policy Generalization
+
+---
+
+## Current Research & Selected Projects
+
+### Vision-Based Quadrotor Control and World Models
+**Kumar Robotics · University of Pennsylvania**
+
+Investigating structured sensory representations and learned
+physical dynamics for vision-based aerial control.
+
+- Temporal Transformer representations for visual state estimation.
+- Privileged-teacher distillation and asymmetric reinforcement learning.
+- Recurrent state-space models for learning action-conditioned dynamics.
+- Physically structured world models for control-relevant prediction
+  and generalization across objectives.
+
+[Repository](https://github.com/SumukhShrote/VisualQuadrotorControl)
+
+### Sim-to-Real Reinforcement Learning for Aerial Interception
+**Kumar Robotics · University of Pennsylvania**
+
+Developing learning-based controllers for aggressive quadrotor flight
+and aerial interception on a custom brushless Crazyflie platform.
+
+- Hardware system identification and simulator calibration.
+- Actuator dynamics, firmware control, and latency modeling.
+- Reward shaping and real-world policy evaluation.
+- Comparison against classical control baselines.
+
+### Cross-Embodiment Adaptation of VLA Policies
+**Research Capstone · University of Pennsylvania × PrismaX**
+
+Investigating the adaptation of pretrained vision-language-action
+policies across robotic embodiments.
+
+- Noise-space adaptation of pretrained VLA policies.
+- History-conditioned world models for physical outcome prediction.
+- Learning embodiment-dependent dynamics from interaction.
+- Preserving pretrained behavioral knowledge without retraining
+  the underlying policy.
+
+*Ongoing research.*
+
+### ContactWM — Contact-Conditioned World Models
+**World Models · Robotic Manipulation**
+
+Investigating physically structured world models for contact-rich
+robotic manipulation from visual observations.
+
+- Action-conditioned object dynamics and contact transitions.
+- Structured representations of robot-object interactions.
+- Closed-loop manipulation using predictive state estimation.
+- Diagnostic evaluation of learned physical dynamics.
+
+### Autonomous Perception and Navigation
+**GRASP Laboratory · DARPA Triage Challenge**
+
+Developed autonomous robotic systems for disaster-response scenarios
+using Boston Dynamics Spot and Clearpath Jackal platforms.
+
+- Open-vocabulary semantic exploration and persistent visual memory.
+- Vision-language models for autonomous object search.
+- GPU-accelerated elevation mapping and MPPI control.
+- Real-world robotic integration and field deployment.
+
+### Quadcopter Racing with Curriculum Reinforcement Learning
+**NVIDIA Isaac Lab · Isaac Sim**
+
+Developed a curriculum-based reinforcement learning framework
+for aggressive quadrotor maneuvers, including gate racing and
+powerloops.
+
+- Multi-stage curriculum learning.
+- Maneuver-specific reward shaping.
+- Dynamics randomization for robust control.
+
+[Repository](https://github.com/SumukhShrote/Drone_Racing-Physical-Intelligence)
+
+### MIRA — Autonomous Underwater Vehicle
+**Dreadnought Robotics**
+
+Led a multidisciplinary team of 15 students in developing an
+autonomous underwater vehicle for international competition.
+
+- Underwater visual perception and localization.
+- Vision-based autonomous docking.
+- Optimization-based controller tuning.
+- Autonomous system integration and deployment.
+
+**Global Runner-Up — TAC Challenge 2024**
+
+[Repository](https://github.com/Dreadnought-Robotics/Project-Mira)
+
+---
+
+## Education
+
+**University of Pennsylvania**  
+M.S.E. in Robotics | 2025–2027
+
+**Vellore Institute of Technology**  
+B.Tech. in Computer Science and Engineering | 2021–2025
+
+---
+
+## Technical Skills
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,cpp,pytorch,ros,matlab,linux,docker,git" />
+</p>
+
+| Area | Tools |
+|---|---|
+| Programming | Python, C++, MATLAB |
+| Machine Learning | PyTorch, JAX, Reinforcement Learning |
+| Robotics | ROS, ROS 2, OpenCV |
+| Simulation | NVIDIA Isaac Sim, Isaac Lab, Gazebo |
+| Development | Linux, Docker, Git |
+
+---
+
+## Connect With Me
+
+<p align="center">
+  <a href="https://sumukhshrote.github.io/">
+    <img src="https://img.shields.io/badge/Website-222222?style=for-the-badge&logo=githubpages&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/sumukh-shrote">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:sshrote1@engineering.upenn.edu">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  Open to research discussions and collaborations in robot learning,
+  world models, reinforcement learning, and robotic control.
+</p>
